@@ -1,0 +1,51 @@
+columns:
+  - _id: str
+  - Date: date
+  - Shift: category
+  - Operator: category
+  - Machine: category
+  - Roll No: int
+  - Before Rolling Dia: float
+  - After Rolling Dia: float
+  - Actual Wearness: float
+  - Finish Dia: float
+  - CNC removal: float
+  - Mat to be cut as per SOP(wearness+0.2): float
+  - Total Material Cut: float
+  - Extra Cut: float
+  - Crack: float
+  - Bruise: float
+  - Remarks: category
+
+drop_columns:
+  - _id
+  - 'Remarks'
+  - 'Date' 
+  - 'Shift'
+  - 'Operator' 
+  - 'Mat to be cut as per SOP(wearness+0.2)' 
+  - 'Roll No'
+  - 'Total Material Cut' 
+  - 'CNC removal' 
+  - 'Actual Wearness'
+  - 'Extra Cut'
+
+numerical_columns:
+  - Before Rolling Dia
+  - After Rolling Dia
+  - Finish Dia
+  - Crack
+  - Bruise
+
+categorical_columns:
+  - Machine
+
+# For data transformation
+num_rows_drop:
+  - Crack
+  - Bruise
+
+
+mm_columns:
+  - Before Rolling Dia
+  - After Rolling Dia
